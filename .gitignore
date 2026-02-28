@@ -1,0 +1,22 @@
+# Python compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+ENV/
+env/
+
+# PyInstaller build folders
+build/
+dist/
+*.spec
+
+# VS Code settings
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
